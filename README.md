@@ -16,5 +16,5 @@
 > ***How often, and by how much, do IPOs beat Nifty50? [Benchmark Excess Return Analysis]***
 > 
 
-> ***How often, and by how much, do IPOs beat Nifty50 over 1 year? [Risk Analysis]***
+> ***How often do IPOs lose money over that year, and how big are the losses compared with Nifty50? [Risk Analysis]***
 >
