@@ -31,6 +31,7 @@ create or replace view ipo_vs_nifty as(
     closes as (
         select
             b.company,
+            b.first_date,
             pc1.close as ipo_start,
             pc2.close as ipo_end,
             nc1.close as nifty_start,
