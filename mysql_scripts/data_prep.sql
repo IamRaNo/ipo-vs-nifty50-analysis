@@ -66,11 +66,31 @@ create or replace view ipo_vs_nifty as(
 );
 
 
-select count(*) from ipo_vs_nifty;
+select * from ipo_vs_nifty limit 5;
 
 
 ------------------------------------------------
 -- Created The Data to solve the first question
 ------------------------------------------------
 
+-- =========================================================================================================
+-- Q2. How often do IPOs lose money over that year, and how big are the losses compared with Nifty50?
+-- =========================================================================================================
 
+-- --------------------------------------------
+-- Q2 - Data Creation
+-- --------------------------------------------
+
+create or replace view ipo_downside_risk as
+select
+    company,
+    first_date,
+    ipo_change,
+    nifty_change,
+    case when ipo_change < 0 then 1 else 0 end as ipo_lost_money,
+    case when nifty_change < 0 then 1 else 0 end as nifty_lost_money
+from ipo_vs_nifty;
+
+------------------------------------------------
+-- Created The Data to solve the second question
+------------------------------------------------
